@@ -171,6 +171,11 @@ An end-to-end Playwright smoke test was also used during development to verify t
 recorder state machine (with a fake microphone), create/edit/delete flows, UTF-8 Hindi
 round-tripping, and responsive layout without console errors.
 
+The GitHub Actions pipeline is kept at [`ci/github-actions.yml`](ci/github-actions.yml).
+Copy it to `.github/workflows/ci.yml` when your git token/account has the `workflow` scope
+(the GitHub CLI token used to create this repo did not, so the file was left out of the
+workflow directory).
+
 ## Deploy to Render
 
 [`render.yaml`](render.yaml) defines three resources: a free PostgreSQL database, a Docker
